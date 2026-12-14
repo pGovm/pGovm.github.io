@@ -7,7 +7,8 @@ Hi, I'm Govind Menon. I recently graduated from UNC Charlotte with a Bachelor of
 - Frameworks like ROS2, Nav2, PyTorch, OpenCV, and scikit-learn
 - Edge devices such as Raspberry Pi and Jetson.
 
-[Resume (PDF)](resume.pdf) - [Github](https://github.com/pGovm)
+I've linked my full resume below:
+[Resume (PDF)](resume.pdf)
 
 ## Projects
 

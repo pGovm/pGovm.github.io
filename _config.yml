@@ -1,7 +1,20 @@
 title: P Govind Menon
 description: Software and Robotics Engineer
-theme: minima
 
-email: pgovindmenon07@gmail.com
-github_username: pGovm
-linkedin_username: p-govind-menon
+remote_theme: jekyll/minima
+plugins:
+  - jekyll-remote-theme
+
+author:
+  name: P Govind Menon
+  email: pgovindmenon07@gmail.com
+
+minima:
+  skin: dark
+  social links:
+    - title: Github
+      icon: Github
+      url: "https://github.com/pGovm"
+    - title: LinkedIn
+      icon: linkedin
+      url: https://www.linkedin.com/p-govind-menon"
