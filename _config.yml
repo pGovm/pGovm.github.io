@@ -11,6 +11,7 @@ author:
 
 minima:
   skin: dark
+  hide_site_feed_link: true
   social_links:
     - title: Github
       icon: github
