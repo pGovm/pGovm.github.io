@@ -12,17 +12,9 @@ Frontier exploration is a leading reasearch field where multiple robots are depl
 - Made a multi-stage dockerfile and correspondent docker compose that is suitable for both robot and simulations.
 - Made a custom package for multi-robot sim in Gazebo.
 
-## What is remaining
-- Refining the custom multi-robot package.
-- Add a realsense camera to the Turtlebot3 to allow for VIO.
-- Slowly start porting the Kimera and related repositories.
-- Begin testing and building with the Kimera repo's.
-
-## How it Works
-
-### Roadmap
+## Roadmap
 ```mermaid
-flowchart LR
+flowchart TB
     P0["Phase 0<br/>Housekeeping"]:::done
     P1["Phase 1<br/>Core C++ Libraries"]
     P2["Phase 2<br/>Single-robot ROS2 Layer"]
@@ -41,6 +33,8 @@ flowchart LR
     P0  -.      "any time"  .-> P7
     classDef done fill:#2e7d32, color:fff, stroke:#1b5e20
 ```
+
+## How it Works
 
 ### System Architecture
 ```mermaid

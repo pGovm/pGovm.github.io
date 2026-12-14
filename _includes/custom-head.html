@@ -8,6 +8,11 @@
         box.replaceWith(div);
     }
 
-    mermaid.initialize({ startOnLoad: false });
+    mermaid.initialize({ 
+        startOnLoad: false,
+        theme: "dark",
+        themeVariables: { fontSize: "16px", fontFamily: "inherit" },
+        flowchart: { curve: "basis", padding: 15 }
+     });
     await mermaid.run();
 </script>
