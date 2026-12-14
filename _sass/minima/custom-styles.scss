@@ -10,6 +10,6 @@
     transition: filter 0.2s;
 }
 
-.mermaid .node.hover rect {
+.mermaid .node:hover rect {
     filter: drop-shadow(0 0 8px #38bdf8);
 }
