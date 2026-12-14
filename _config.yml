@@ -13,7 +13,7 @@ minima:
   skin: dark
   social_links:
     - title: Github
-      icon: Github
+      icon: github
       url: "https://github.com/pGovm"
     - title: LinkedIn
       icon: linkedin
