@@ -46,7 +46,7 @@ flowchart LR
 ```mermaid
 flowchart TB
     subgraph HOST["Linux Host"]
-        GPU["NVIDIA GPU + driver</br/>NVIDIA Container Toolkit"]
+        GPU["NVIDIA GPU + driver<br/>NVIDIA Container Toolkit"]
         X11["X11 server<br/>turtlebot3_world, waffle_pi"]
         MAPS["maps/ folder"]
     end
@@ -60,7 +60,7 @@ flowchart TB
         MS["map_saver_cli"]
     end
     GPU  -.    "GPU"                        .-> SIM
-    X11  -.    "displat                     .-> SIM
+    X11  -.    "display"                     .-> SIM
     GZ                   <-->                   BR
     TEL  --    "/cmd_vel"                   --> BR
     BR   --    "/scan, /odom, /tf, /clock"  --> CART
