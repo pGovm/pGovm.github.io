@@ -8,7 +8,7 @@ title: Frontier Exploration
 ## Overview
 Frontier exploration is a leading reasearch field where multiple robots are deployed to a foreign environment and they collectively map the area. This research is happening under the bigger umbrella of robotics swarms and for the main goal of making search and rescue operations faster, safer, and more efficient. Currently this project is at the stage of robotic simulations in Gazebo with the ROBOTIS Turtlebot3's and their stack.
 
-## What I built so far
+## What I built
 - Made a multi-stage dockerfile and correspondent docker compose that is suitable for both robot and simulations.
 - Made a custom package for multi-robot sim in Gazebo.
 
