@@ -11,7 +11,7 @@ author:
 
 minima:
   skin: dark
-  social links:
+  social_links:
     - title: Github
       icon: Github
       url: "https://github.com/pGovm"
