@@ -21,5 +21,13 @@
         },
         flowchart: { curve: "basis", padding: 15 }
      });
-    await mermaid.run();
+    const visible = [...document.querySelectorAll(".mermaid")]
+     .filter(el => !el.closest("details:not([open])"));
+    await mermaid.run({ nodes: visible });
+
+    document.querySelectorAll("details").forEach(d => {
+        d.addEventListener("toggle", () => {
+            if (d.open) mermaid.run({ nodes: d.querySelectorAll(".mermaid") })
+        })
+    })
 </script>

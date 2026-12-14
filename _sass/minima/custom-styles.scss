@@ -67,3 +67,17 @@
         background: rgba(120, 170, 255, 0.15);
     }
 }
+
+details {
+    margin: 1.5rem 0;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    padding: 0.5rem 1rem;
+
+    summary {
+        cursor: pointer;
+        font-weight: 600;
+    }
+
+    &[open] summary { margin-bottom: 1rem }
+}

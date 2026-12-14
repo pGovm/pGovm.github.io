@@ -36,6 +36,9 @@ flowchart TB
 
 ## How it Works
 
+<details markdown="1">
+<summary>Show architecture</summary>
+
 ### System Architecture
 ```mermaid
 flowchart TB
@@ -84,6 +87,8 @@ flowchart TB
     VOL[("named volumes<br/>build, install, log")]                      --> SVC1
     MAPD[("maps/")]                                 -- "/root/maps"     --> SVC1
 ```
+
+</details>
 
 ## Results
 
