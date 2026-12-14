@@ -13,6 +13,10 @@ Frontier exploration is a leading reasearch field where multiple robots are depl
 - Made a custom package for multi-robot sim in Gazebo.
 
 ## Roadmap
+
+<details markdown="1">
+<summary>Show roadmap</summary>
+
 ```mermaid
 flowchart TB
     P0["Phase 0<br/>Housekeeping"]:::done
@@ -33,6 +37,8 @@ flowchart TB
     P0  -.      "any time"  .-> P7
     classDef done fill:#2e7d32, color:fff, stroke:#1b5e20
 ```
+
+</details>
 
 ## How it Works
 
