@@ -26,7 +26,7 @@ I've linked my full resume below:
         <ul class="tags"><li>ROS2</li><li>SLAM</li><li>Nav2</li></ul>
     </a>
     <a class="project-card" href="/projects/deep-learning.html">
-        <img src="/assets/images/frontier-thumb.png" alt="Transformer Block">
+        <img src="/assets/images/deep-thumb.png" alt="Transformer Block">
         <h3>Deep Learning Projects</h3>
         <p>Repo for building Deep Learning models with different structures.</p>
         <ul class="tags"><li>ROS2</li><li>SLAM</li><li>Nav2</li></ul>
