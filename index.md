@@ -20,7 +20,7 @@ I've linked my full resume below:
 | Deep Learning Projects | Jupyter Notebook | Repo for building Deep Learning models with different structures | [View Project](https://github.com/pGovm/introToDL.git) |
 
 <div class="project-grid">
-    <a class="project-card" href="/projects/frontier-exploration.md">
+    <a class="project-card" href="/projects/frontier-exploration.html">
         <img src="/assets/images/frontier-thumb.png" alt="Turtlebot3">
         <h3>Frontier Exploration</h3>
         <p>Multi-robot exploration of unknown environments.</p>
