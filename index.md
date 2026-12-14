@@ -18,3 +18,12 @@ I've linked my full resume below:
 | Frontier Exploration | ROS2, SLAM, Nav2 | Multi-robot exploration in unknown environments | [View Page](projects/frontier-exploration.md) |
 | IGVC 2026 | ROS2, Nav2, Yolo, OpenCV, Jetson | Self-driving robot that can navigate unknown tracks | [View Project](https://github.com/Gold-Rush-Robotics/IGVC_robot_2026.git) |
 | Deep Learning Projects | Jupyter Notebook | Repo for building Deep Learning models with different structures | [View Project](https://github.com/pGovm/introToDL.git) |
+
+<div class="project-grid">
+    <a class="project-card" href="/projects/frontier-exploration.md">
+        <img src="/assets/images/frontier-thumb.png" alt="Turtlebot3">
+        <h3>Frontier Exploration</h3>
+        <p>Multi-robot exploration of unknown environments.</p>
+        <ul class="tags"><li>ROS2</li><li>SLAM</li><li>Nav2</li></ul>
+    </a>
+</div>

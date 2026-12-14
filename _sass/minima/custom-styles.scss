@@ -1,3 +1,5 @@
+// Mermaid Styles
+
 .mermaid .flowchart-link {
     stroke-dasharray: 6 4;
     animation: flow 1s linear infinite;
@@ -12,4 +14,56 @@
 
 .mermaid .node:hover rect {
     filter: drop-shadow(0 0 8px #38bdf8);
+}
+
+// Project Card Styles
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+    margin: 1.5rem 0;
+}
+
+.project-card {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.03);
+    transition: transform 0.15s ease, border-color 0.15s ease;
+
+    &:hover {
+        transform: translateY(-3px);
+        border-color: rgba(120, 170, 255, 0.6);
+        text-decoration: none;
+    }
+
+    img {
+        width: 100%;
+        aspect-ratio: 16/9;
+        object-fit: cover;
+        display: block;
+    }
+
+    h3, p { margin: 0.75rem 1rem 0.25rem; }
+    p { font-size: 0.9rem; opacity: 0.8; }
+}
+
+.tags {
+    list-style: none;
+    margin: 0.5rem 1rem 1rem;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+
+    li {
+        font-size: 0.75rem;
+        padding: 0.15rem 0.55rem;
+        border-radius: 999px;
+        background: rgba(120, 170, 255, 0.15);
+    }
 }
