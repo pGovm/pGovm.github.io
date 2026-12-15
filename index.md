@@ -1,14 +1,19 @@
 ---
 layout: home
 ---
+<div class="intro" markdown="1">
+<img class="avatar" src="/assets/images/profile.jpg" alt="Photo of Govind Menon">
 
-Hi, I'm Govind Menon. I recently graduated from UNC Charlotte with a Bachelor of Science in Computer and Electrical Engineering. I am interested in Software and Robotics and have experience with:
-- Tools such as Docker, Git, and KiCAD
-- Frameworks like ROS2, Nav2, PyTorch, OpenCV, and scikit-learn
-- Edge devices such as Raspberry Pi and Jetson.
+Hi, I'm Govind Menon. I recently graduated from UNC Charlotte with a Bachelor of Science in Computer and Electrical Engineering. I am interested in Software and Robotics.
 
-I've linked my full resume below:
-[Resume (PDF)](resume.pdf)
+For my complete resume, [click here](resume.pdf)
+
+</div>
+
+<ul class="tags skills">
+    <li>ROS2</li><li>Nav2</li><li>PyTorch</li><li>OpenCV</li><li>scikit-learn</li>
+    <li>Docker</li><li>Git</li><li>KiCad</li><li>Raspberry Pi</li><li>NVidia Jetson</li>
+</ul>
 
 ## Projects
 

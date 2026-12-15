@@ -1,3 +1,24 @@
+// Intro Style
+
+.intro {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+
+    @media (max-width: 600px) { flex-direction: column; text-align: center; }
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2-x solid rgba(120, 170, 255, 0.5);
+}
+
+.tag.skills { margin: 1rem 0 2rem; }
+
 // Mermaid Styles
 
 .mermaid .flowchart-link {
