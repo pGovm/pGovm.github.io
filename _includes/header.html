@@ -1,0 +1,21 @@
+<header class="site-header">
+    <div class="wrapper header-bar">
+        <a class="site-title" href="{{ '/' | relative_url }}">
+            {{ site.title | escape }}
+        </a>
+
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-backdrop" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </label>
+
+        <label for="menu-toggle" class="menu-backdrop"></label>
+
+        <nav class="side-menu">
+            <a href="{% link index.md %}">Home</a>
+            <a href="{% link projects/frontier-exploration.md %}">Frontier Exploration</a>
+            <a href="{% link projects/igvc-robot-2026.md %}">IGVC Robot</a>
+            <a href="{% link projects/deep-learning.md %}">Deep Learning Projects</a>
+        </nav>
+    </div>
+</header>

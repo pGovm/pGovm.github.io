@@ -6,7 +6,7 @@ layout: home
 
 Hi, I'm Govind Menon. I recently graduated from UNC Charlotte with a Bachelor of Science in Computer and Electrical Engineering. I am interested in Software and Robotics.
 
-For my complete resume, [click here](resume.pdf)
+[Resume](resume.pdf)
 
 </div>
 
