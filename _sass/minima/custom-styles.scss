@@ -29,6 +29,7 @@
 .menu-button {
     display: flex; flex-direction: column; gap: 5px;
     padding: 8px; cursor: pointer; z-index: 1001;
+    position: fixed; top: 0.9rem; right: 1.5rem;
     span {
         display: block; width: 24px; height: 2px; border-radius: 2px;
         background: currentColor; transition: transform 0.2s, opacity 0.2s;
